@@ -38,3 +38,14 @@ metadata.
 | 0031 | Live-code patterns with mini-notation | Implemented | 2026-08-20 | default-agent | strudel, live-coding, patterns, parser, transforms, tui, playback |
 | 0032 | Control tracks through contextual parameter pages | Implemented | 2026-08-20 | default-agent | performance, tui, parameters, p-locks, sampler, dsp, live |
 | 0033 | Lock QWERTY note entry to musical scales | Implemented | 2026-08-21 | default-agent | harmony, scales, chords, qwerty, tui, input, playback |
+| 0034 | Preserve bounded continuous realtime processing | Proposed | 2026-09-13 | Codex | audio, realtime |
+| 0035 | Preserve recoverable project writes | Proposed | 2026-09-13 | Codex | persistence, recovery |
+| 0036 | Expose coherent keyboard composition workflows | Proposed | 2026-09-13 | Codex | ux, keyboard, cli |
+| 0037 | Verify user journeys through a real terminal | Proposed | 2026-09-13 | Codex | testing, tui, ttry |
+| 0038 | Share composition state through portable engine boundaries | Proposed | 2026-09-13 | Codex | architecture, embedded, session |
+| 0039 | Qualify a reference hardware profile before firmware expansion | Proposed | 2026-09-13 | Codex | esp32, hardware, qualification |
+| 0040 | Operate standalone through eight knobs and a computer keyboard | Proposed | 2026-09-13 | Codex | esp32, input, display |
+| 0041 | Play sample audio within a declared embedded budget | Proposed | 2026-09-13 | Codex | esp32, audio, sampler |
+| 0042 | Exchange validated project bundles with standalone storage | Proposed | 2026-09-13 | Codex | projects, assets, storage |
+| 0043 | Qualify releases against complete instrument journeys | Proposed | 2026-09-13 | Codex | release, testing, reliability |
+| 0044 | Synchronize sequencing to MIDI clock | Proposed | 2026-09-13 | Codex | midi, timing, sync |
